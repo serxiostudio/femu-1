@@ -1,0 +1,23 @@
+FeMu-1 licence
+
+Last updated: 28 December 2026. "The author" is serxiostudio (https://github.com/serxiostudio).
+
+FeMu-1 is free of charge. It is not open source software; the open source parts in it keep their own licences (see "Open source notices").
+
+1. Use. You may use FeMu-1 free of charge on your own devices, for personal or professional work, including live performance, recording and teaching. The music you make with it is yours.
+
+2. Distribution. Get FeMu-1 only from the author. Do not upload, sell or redistribute the app elsewhere.
+
+3. No modification. Do not modify, decompile or reverse engineer the app, except where the law or the licence of an open source part allows it.
+
+4. Ownership. The app, its name, icon and design belong to the author. You get the right to use it, not its ownership.
+
+5. Firmwares. FeMu-1 contains no firmware. The firmwares that you download or open belong to their authors, and each has its own licence. You are responsible for having the right to use the ones you open.
+
+6. No affiliation. FeMu-1 is an independent project. It is not made, endorsed or supported by M-VAVE or by the authors of the firmwares. "M-VAVE" and "FM-1" are names of their owners, used here only to say what the app emulates.
+
+7. No warranty. The app is provided "as is". A firmware may behave differently from the real FM-1, the sound may break up, and saved patches may be lost. Try your setup before you depend on it, and keep copies of what matters to you.
+
+8. Limitation of liability. As far as the law allows, the author is not liable for losses that come from using the app or from being unable to use it. Nothing here limits rights that the law gives you as a consumer and that cannot be excluded.
+
+9. Changes. The author may update the app and these terms. The terms that come with a version apply to that version.

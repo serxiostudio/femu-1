@@ -1,0 +1,35 @@
+Privacy
+
+Last updated: 28 December 2026.
+
+In short: FeMu-1 has no accounts, analytics, ads or crash reports, and the author receives no data from it. It connects to the internet only to show and download firmwares.
+
+What is stored, and where
+
+These stay in the app's own storage on your phone: the firmwares you install, what each one saves in its flash memory (patches and settings), a picture of its screen, the code prepared for your phone, the MIDI learn assignments, your MIDI connections by device name, and the app's settings.
+
+Removing a firmware deletes its files. Uninstalling FeMu-1 deletes everything.
+
+If backups are switched on in your phone, Android may include this data in them, under your own account and Google's terms. The author has no access to them.
+
+Internet connections
+
+- When you open the list of firmwares, the app asks The Firmware Hub (thefirmwarehub.com) for its current list.
+- When you download a firmware, the app connects to the site that publishes it. That is mostly The Firmware Hub; for a few it is GitHub or M-VAVE's own server.
+
+As with any web page, those sites see your IP address and the technical details that Android sends with each request, such as the Android version and the phone model. Their own privacy policies apply. FeMu-1 adds nothing that identifies you, and what you type in the search box stays on the phone.
+
+MIDI and sound
+
+FeMu-1 exchanges MIDI with the devices plugged into your phone and with other apps on it that connect to "FeMu-1". Nothing of it is recorded or sent anywhere else. The app does not use the microphone.
+
+Permissions
+
+- Internet: to list and download firmwares.
+- Foreground service, media playback: to keep the sound going behind other apps and with the screen off.
+- Wake lock: to keep the phone from sleeping while it plays.
+- Notifications: to show that it is playing, with a button to close it.
+
+Questions and changes
+
+For questions about privacy, contact the author at https://github.com/serxiostudio. If this notice changes, the new one comes with the new version of the app.

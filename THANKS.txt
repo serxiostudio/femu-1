@@ -1,0 +1,32 @@
+Thanks
+
+FeMu-1 exists thanks to the work of others.
+
+Joakim Eriksson
+For fm1-emu, the emulator of the FM-1's hardware that runs inside this app, and for its checked list of firmwares.
+https://github.com/joakimeriksson/fm1-emu
+
+The community that found out how the FM-1 works
+fm1-emu is built on their reverse engineering:
+AL-255, FM-1-RE: https://github.com/AL-255/FM-1-RE
+ip2k, lunar-modulator: https://github.com/ip2k/lunar-modulator
+kagaimiq, jielie: https://kagaimiq.github.io/jielie
+hugelton, Felucca: https://github.com/hugelton/Felucca
+cicloid, awesome-fm-1: https://github.com/cicloid/awesome-fm-1
+
+utopick
+For Tether, the firmware that makes a real FM-1 a panel, and for describing its protocol so that this app can speak it.
+https://github.com/utopick/fm1-pocket
+
+The Firmware Hub
+For gathering the firmwares and keeping their list up to date. The kinds, versions and part of the descriptions come from its catalogue, used under CC BY 4.0 and adapted to this app.
+https://thefirmwarehub.com
+https://creativecommons.org/licenses/by/4.0/
+
+The authors of the firmwares
+For making them and publishing them. Each one is named beside its firmware in the list.
+
+M-VAVE
+For the FM-1 itself, and for publishing its firmware V15 under the Apache License 2.0.
+
+To be thanked here does not mean that they endorse this app.
