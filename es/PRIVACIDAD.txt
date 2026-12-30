@@ -1,6 +1,6 @@
 Privacidad
 
-Última actualización: 28 de diciembre de 2026. Es una traducción del texto en inglés que lleva la app.
+Última actualización: 30 de diciembre de 2026. Es una traducción del texto en inglés.
 
 En resumen: FeMu-1 no tiene cuentas, analíticas, anuncios ni informes de fallos, y el autor no recibe ningún dato de la app. Solo se conecta a internet para mostrar y descargar firmwares.
 
@@ -18,6 +18,10 @@ Conexiones a internet
 - Cuando descargas un firmware, la app se conecta al sitio que lo publica. Casi siempre es The Firmware Hub; en unos pocos casos es GitHub o el servidor de M-VAVE.
 
 Como con cualquier página web, esos sitios ven tu dirección IP y los datos técnicos que Android envía con cada petición, como la versión de Android y el modelo del móvil. Se aplican sus propias políticas de privacidad. FeMu-1 no añade nada que te identifique, y lo que escribes en el buscador se queda en el móvil.
+
+Edición de Google Play
+
+La edición de Google Play no tiene permiso de internet y no se conecta a ningún servidor. Incluye el firmware V15 de M-VAVE (Apache License 2.0) y no descarga otros. El resto de este aviso también vale para ella.
 
 MIDI y sonido
 
