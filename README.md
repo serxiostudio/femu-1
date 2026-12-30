@@ -13,10 +13,13 @@ unmodified, and you can switch from one to another in a few taps.
   Each one keeps its own patches and settings.
 - **Panel:** all the knobs, buttons and keys, held sideways or upright. The FM-1's screen can fill the phone's.
 - **MIDI in and out:** with USB devices and with other apps on the phone. MIDI learn assigns your controller to any control.
+- **Presets:** send `.syx` and `.mid` files to a firmware, open its author's web editor if it has one, and export all it has saved
+  to one file, as a backup.
 - **A real FM-1 as the panel:** with the [Tether](https://github.com/utopick/fm1-pocket) firmware on it, its knobs, buttons
   and keys work the app, and it shows the app's screen and lights. This is new, and tested so far only against an
   emulated unit.
 - **Sound:** it goes on behind other apps and with the screen off. The buffer adapts by itself, or you can set it.
+  Two of the phone's cores share the heavy presets.
 
 <img src="images/firmwares.png" width="320" alt="The list of firmwares to download">
 
@@ -32,7 +35,8 @@ unmodified, and you can switch from one to another in a few taps.
 2. Open it. Android asks you to allow your browser to install apps.
 3. Google Play Protect may warn about it, because the app does not come from Google Play.
 
-New versions install over the old one and keep your patches. Uninstalling the app deletes them.
+New versions install over the old one and keep your patches. Uninstalling the app deletes them, unless you export them
+first under **Presets**.
 
 No firmware is included. Open **Firmwares** in the app, then **Download**, and pick one. The first time a firmware runs, the
 app spends some seconds preparing its code.

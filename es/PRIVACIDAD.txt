@@ -1,6 +1,6 @@
 Privacidad
 
-Última actualización: 28 de diciembre de 2026. Es una traducción del texto en inglés que lleva la app.
+Última actualización: 30 de diciembre de 2026. Es una traducción del texto en inglés que lleva la app.
 
 En resumen: FeMu-1 no tiene cuentas, analíticas, anuncios ni informes de fallos, y el autor no recibe ningún dato de la app. Solo se conecta a internet para mostrar y descargar firmwares.
 
@@ -10,12 +10,15 @@ Todo esto se queda en el almacenamiento propio de la app en tu móvil: los firmw
 
 Al quitar un firmware se borran sus archivos. Al desinstalar FeMu-1 se borra todo.
 
+Cuando exportas los datos de un firmware, o le envías un archivo, eliges tú el archivo, y la app no abre ningún otro. Un archivo exportado se queda donde lo guardes hasta que lo borres.
+
 Si tienes activadas las copias de seguridad del móvil, Android puede incluir estos datos en ellas, en tu propia cuenta y según las condiciones de Google. El autor no tiene acceso a ellas.
 
 Conexiones a internet
 
 - Cuando abres la lista de firmwares, la app pide a The Firmware Hub (thefirmwarehub.com) su lista actual.
 - Cuando descargas un firmware, la app se conecta al sitio que lo publica. Casi siempre es The Firmware Hub; en unos pocos casos es GitHub o el servidor de M-VAVE.
+- Cuando abres el editor de un firmware, la página de su autor se abre en tu navegador. La página no forma parte de FeMu-1: si le permites usar MIDI, puede intercambiar sonidos y ajustes con el firmware que está en marcha.
 
 Como con cualquier página web, esos sitios ven tu dirección IP y los datos técnicos que Android envía con cada petición, como la versión de Android y el modelo del móvil. Se aplican sus propias políticas de privacidad. FeMu-1 no añade nada que te identifique, y lo que escribes en el buscador se queda en el móvil.
 
