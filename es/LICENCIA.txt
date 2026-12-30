@@ -1,0 +1,23 @@
+Licencia de FeMu-1
+
+Última actualización: 28 de diciembre de 2026. "El autor" es serxiostudio (https://github.com/serxiostudio). Es una traducción del texto en inglés que lleva la app.
+
+FeMu-1 es gratuita. No es software de código abierto; las partes de código abierto que contiene conservan sus propias licencias (consulta "Avisos de código abierto").
+
+1. Uso. Puedes usar FeMu-1 gratis en tus propios dispositivos, para trabajo personal o profesional, incluidos los conciertos, la grabación y la enseñanza. La música que hagas con ella es tuya.
+
+2. Distribución. Obtén FeMu-1 solo del autor. No subas, vendas ni redistribuyas la app en otros sitios.
+
+3. Sin modificaciones. No modifiques, descompiles ni hagas ingeniería inversa de la app, salvo donde lo permita la ley o la licencia de una parte de código abierto.
+
+4. Propiedad. La app, su nombre, su icono y su diseño pertenecen al autor. Recibes el derecho a usarla, no su propiedad.
+
+5. Firmwares. FeMu-1 no contiene ningún firmware. Los que descargas o abres pertenecen a sus autores, y cada uno tiene su propia licencia. Eres responsable de tener derecho a usar los que abras.
+
+6. Sin afiliación. FeMu-1 es un proyecto independiente. No está hecho, respaldado ni mantenido por M-VAVE ni por los autores de los firmwares. "M-VAVE" y "FM-1" son nombres de sus propietarios, y aquí solo se usan para decir qué emula la app.
+
+7. Sin garantía. La app se ofrece "tal cual". Un firmware puede comportarse de forma distinta que en el FM-1 real, el sonido puede cortarse y los patches guardados pueden perderse. Prueba tu montaje antes de depender de él, y guarda copias de lo que te importe.
+
+8. Límite de responsabilidad. Hasta donde lo permita la ley, el autor no responde de las pérdidas que se deriven de usar la app o de no poder usarla. Nada de esto limita los derechos que la ley te da como consumidor y que no se pueden excluir.
+
+9. Cambios. El autor puede actualizar la app y estas condiciones. Las que acompañan a una versión se aplican a esa versión.
