@@ -29,12 +29,13 @@ code { font: .9em ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywh
 .studio + .brand { margin-left: -10px; }
 @media (max-width: 760px) { .top .wrap { gap: 18px; } .studio { font-size: 14px; } .studio::after { margin-left: 8px; } }
 .brand img { width: 32px; height: 32px; }
-@media (max-width: 380px) { .brand img { display: none; } }
+@media (max-width: 760px) { .brand { gap: 7px; } .brand img { width: 26px; height: 26px; } }
 .top nav { display: flex; gap: 22px; }
 .top nav a { color: var(--soft); text-decoration: none; font-size: 15px; }
 .top nav a:hover { color: var(--amber); }
 .lang { display: flex; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; font-size: 14px; font-weight: 600; }
 .lang > * { padding: 10px 13px; text-decoration: none; color: var(--soft); }
+@media (max-width: 345px) { .top .wrap { gap: 10px; } .studio { font-size: 13px; } .lang > * { padding: 10px 9px; } }
 .lang [aria-current] { background: var(--amber); color: #1c1305; }
 @media (max-width: 760px) { .top nav { display: none; } }
 
