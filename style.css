@@ -23,7 +23,13 @@ code { font: .9em ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywh
 .top { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; gap: 22px; min-height: 60px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text); text-decoration: none; margin-right: auto; }
+.studio { color: var(--soft); text-decoration: none; font-size: 15px; white-space: nowrap; padding: 10px 0; }
+.studio:hover { color: var(--amber); }
+.studio::after { content: "/"; color: var(--muted); margin-left: 12px; }
+.studio + .brand { margin-left: -10px; }
+@media (max-width: 760px) { .top .wrap { gap: 18px; } .studio { font-size: 14px; } .studio::after { margin-left: 8px; } }
 .brand img { width: 32px; height: 32px; }
+@media (max-width: 380px) { .brand img { display: none; } }
 .top nav { display: flex; gap: 22px; }
 .top nav a { color: var(--soft); text-decoration: none; font-size: 15px; }
 .top nav a:hover { color: var(--amber); }

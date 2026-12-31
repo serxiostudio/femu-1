@@ -136,6 +136,7 @@ def page(t, name, title, body, up):
         lang = f'<span aria-current="true">EN</span><a href="{other}" hreflang="es" lang="es" aria-label="Español">ES</a>'
     else:
         lang = f'<a href="{other}" hreflang="en" lang="en" aria-label="English">EN</a><span aria-current="true">ES</span>'
+    studio = "https://serxiostudio.github.io/" + ("es/" if t is ES else "")
     index = "" if name == "index.html" else "./"
     nav = "".join(f'<a href="{index}#{i}">{x}</a>' for i, x in t["nav"])
     ld = ""
@@ -181,6 +182,7 @@ def page(t, name, title, body, up):
 {ld}</head>
 <body>
 <header class="top"><div class="wrap">
+  <a class="studio" href="{studio}">Serxio Studio</a>
   <a class="brand" href="./"><img src="{up}images/icon.svg" alt="">FeMu-1</a>
   <nav>{nav}</nav>
   <div class="lang">{lang}</div>
@@ -188,7 +190,7 @@ def page(t, name, title, body, up):
 {body}
 <footer><div class="wrap">
   <p>{t['note']}</p>
-  <nav><a href="legal.html#licence">{t['licence']}</a><a href="legal.html#privacy">{t['privacy']}</a><a href="{up}OPEN-SOURCE-NOTICES.txt">{t['oss']}</a><a href="{up}THANKS.txt">{t['thanks']}</a><a href="{REPO}">GitHub</a></nav>
+  <nav><a href="{studio}">Serxio Studio</a><a href="legal.html#licence">{t['licence']}</a><a href="legal.html#privacy">{t['privacy']}</a><a href="{up}OPEN-SOURCE-NOTICES.txt">{t['oss']}</a><a href="{up}THANKS.txt">{t['thanks']}</a><a href="{REPO}">GitHub</a></nav>
 </div></footer>
 </body>
 </html>
