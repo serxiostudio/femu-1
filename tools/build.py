@@ -9,6 +9,7 @@ For a new version of the app, edit tools/release.json first:
                     {"flagged": 0, "engines": 66, "date": "2027-01-02"}, as the report says.
                     While it is null, the page says nothing about antivirus results.
 """
+import hashlib
 import json
 from html import escape
 from pathlib import Path
@@ -21,13 +22,15 @@ KOFI = "https://ko-fi.com/serxio"
 APK = f"FeMu-1-{R['version']}.apk"
 APK_URL = f"{REPO}/releases/download/v{R['version']}/{APK}"
 VT = "https://www.virustotal.com/gui/file/" + R["sha256"]
-PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>'
+# A new address for each version of the styles, so that no browser shows a new page with the old ones.
+CSS_V = hashlib.sha256((ROOT / "style.css").read_bytes()).hexdigest()[:8]
+PLAY = '<svg width="38" height="38" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>'
 TETHER = "https://thefirmwarehub.com/firmware/tether/"
 TETHER_GUIDE = "https://github.com/utopick/fm1-pocket/blob/HEAD/pocket/firmware/MANUAL.md"
 
-DOWN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>'
-CUP = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V6zm14 2h1.5a2.5 2.5 0 0 1 0 5H17v-2h1.5a.5.5 0 0 0 0-1H17V8zM4 20h12v1.5H4z"/></svg>'
-SHIELD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>'
+DOWN = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>'
+CUP = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V6zm14 2h1.5a2.5 2.5 0 0 1 0 5H17v-2h1.5a.5.5 0 0 0 0-1H17V8zM4 20h12v1.5H4z"/></svg>'
+SHIELD = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>'
 
 EN = dict(
     lang="en", title="FeMu-1: the FM-1 synthesizer, emulated on Android",
@@ -169,7 +172,7 @@ def page(t, name, title, body, up):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#18191b">
 <link rel="icon" type="image/svg+xml" href="{up}images/icon.svg">
-<link rel="stylesheet" href="{up}style.css">
+<link rel="stylesheet" href="{up}style.css?v={CSS_V}">
 {ld}</head>
 <body>
 <header class="top"><div class="wrap">
