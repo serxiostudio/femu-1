@@ -21,6 +21,7 @@
 <meta name="theme-color" content="#18191b">
 <link rel="icon" type="image/svg+xml" href="../images/icon.svg">
 <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "FeMu-1", "description": "Toca Felucca y cambia a otros dos firmwares, Matrix 6000 y B3 ORGAN, con un toque.", "thumbnailUrl": "https://serxiostudio.github.io/femu-1/images/video.jpg", "contentUrl": "https://serxiostudio.github.io/femu-1/video/femu-1-demo-en.mp4", "uploadDate": "2026-12-31T18:30:00+01:00", "duration": "PT45S", "inLanguage": "en"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FeMu-1", "url": "https://serxiostudio.github.io/femu-1/es/", "description": "App gratuita para Android que emula el sintetizador M-VAVE FM-1. Ejecuta los firmwares del FM-1 sin modificarlos, con su panel, su sonido y su MIDI.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Android 8.0 or later", "softwareVersion": "1.0.0", "downloadUrl": "https://github.com/serxiostudio/femu-1/releases/download/v1.0.0/FeMu-1-1.0.0.apk", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "screenshot": ["https://serxiostudio.github.io/femu-1/images/panel.png", "https://serxiostudio.github.io/femu-1/images/firmwares.png", "https://serxiostudio.github.io/femu-1/images/sequencer.png", "https://serxiostudio.github.io/femu-1/images/upright.png"], "author": {"@type": "Person", "name": "serxiostudio", "url": "https://github.com/serxiostudio"}}</script>
 </head>
 <body>
@@ -43,6 +44,16 @@
   </div>
   <div class="device"><img src="../images/panel.png" width="1400" height="674" alt="Panel de FeMu-1: knobs, botones, pantalla y teclas, con el firmware Felucca en marcha"></div>
 </div>
+
+<section class="band" id="video"><div class="wrap">
+  <h2>Míralo en 45 segundos</h2>
+  <p class="muted">Toca Felucca y cambia a otros dos firmwares, Matrix 6000 y B3 ORGAN, con un toque.</p>
+  <a class="video-box" href="../video/femu-1-demo-en.mp4" aria-label="Reproducir el vídeo de FeMu-1">
+    <img src="../images/video.jpg" width="1280" height="720" loading="lazy" alt="">
+    <span class="video-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></span>
+  </a>
+  <p class="fine">Demo animada con el sonido y la pantalla del FM-1 generados por el motor de la app. La espera al arrancar cada firmware está cortada. Textos en inglés.</p>
+</div></section>
 
 <section class="band" id="features"><div class="wrap">
   <h2>El sinte entero, no solo su sonido</h2>
@@ -113,6 +124,21 @@
   </aside>
 </div></div>
 </main>
+<script>
+// The video downloads only after a click. Without JavaScript it is a normal link.
+document.querySelector('.video-box').addEventListener('click', function (e) {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  const box = document.createElement('div'), v = document.createElement('video');
+  box.className = 'video-box';
+  v.src = this.href; v.poster = this.querySelector('img').src;
+  v.controls = v.playsInline = v.autoplay = true;
+  v.setAttribute('aria-label', 'FeMu-1');
+  box.append(v);
+  this.replaceWith(box);
+  v.focus();
+});
+</script>
 <footer><div class="wrap">
   <p>FeMu-1 es un proyecto independiente. No está hecho, respaldado ni mantenido por M-VAVE ni por los autores de los firmwares.</p>
   <nav><a href="legal.html#licence">Licencia</a><a href="legal.html#privacy">Privacidad</a><a href="../OPEN-SOURCE-NOTICES.txt">Avisos de código abierto</a><a href="../THANKS.txt">Agradecimientos</a><a href="https://github.com/serxiostudio/femu-1">GitHub</a></nav>
