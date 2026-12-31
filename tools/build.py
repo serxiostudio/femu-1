@@ -25,6 +25,8 @@ VT = "https://www.virustotal.com/gui/file/" + R["sha256"]
 # A new address for each version of the styles, so that no browser shows a new page with the old ones.
 CSS_V = hashlib.sha256((ROOT / "style.css").read_bytes()).hexdigest()[:8]
 PLAY = '<svg width="38" height="38" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>'
+# The site's code at goatcounter.com, which counts its visits. Empty: nothing is counted, and the texts do not say so.
+GOAT = R["goatcounter"]
 TETHER = "https://thefirmwarehub.com/firmware/tether/"
 TETHER_GUIDE = "https://github.com/utopick/fm1-pocket/blob/HEAD/pocket/firmware/MANUAL.md"
 
@@ -71,12 +73,16 @@ EN = dict(
         ("The sound breaks up on my phone", "The app emulates the FM-1's whole processor, so the heaviest firmwares can be too much for a modest phone. The app shows how much CPU is in use. In Settings, try a longer audio buffer or a slower clock, and leave Processor cores on Two. A lighter firmware also helps."),
         ("Do my FM-1's knobs move the ones in the app?", f'With the <a href="{TETHER}">Tether</a> firmware on the FM-1, yes. Most other firmwares send the notes of the keys by USB, but not the knobs. Tether replaces the firmware on your FM-1, so make a backup first, as <a href="{TETHER_GUIDE}#installing-it">its guide</a> explains.'),
         ("Will I lose my patches when I update?", "No. New versions install over the old one and keep them. Uninstalling the app deletes them, so export them first under <strong>Presets</strong> if you want to keep them. Only the same version of the firmware can read the exported file back."),
-        ("Does it collect any data?", "No. It has no accounts, ads or analytics, and it connects to the internet only to list and download firmwares. A firmware's editor is its author's page, and opens in your browser."),
+        ("Does it collect any data?", "The app does not. It has no accounts, ads or analytics, and it connects to the internet only to list and download firmwares. A firmware's editor is its author's page, and opens in your browser." + (" This website does count its visits, without cookies: <a href=\"legal.html#website\">what it records</a>." if GOAT else "")),
         ("Is it on Google Play?", "Not yet. For now, download it only from this page."),
         ("How can I check the download?", f"The SHA-256 of <code>{APK}</code> is <code>{R['sha256']}</code>. The one of its signing certificate is <code>{R['cert']}</code>."),
     ],
     note="FeMu-1 is an independent project. It is not made, endorsed or supported by M-VAVE or by the authors of the firmwares.",
-    licence="Licence", privacy="Privacy", oss="Open source notices", thanks="Thanks", legal_t="Licence and privacy", home="Home",
+    licence="Licence", privacy="Privacy", oss="Open source notices", thanks="Thanks", legal_t="Licence and privacy",
+    site_privacy="""<h3 id="website">This website</h3>
+<p>This website (not the app) counts visits with <a href="https://www.goatcounter.com/">GoatCounter</a>, a privacy-friendly statistics service. It uses no cookies and does not follow you to other sites. For each page view it records the page, the site you came from, your browser and operating system, screen size and approximate country (and region in a few countries), and it also counts clicks on the download, Ko-fi and VirusTotal links and on the video's play button. Your IP address is used to tell unique visits apart but is not stored. The statistics are only seen in aggregate. See <a href="https://www.goatcounter.com/help/privacy">GoatCounter's privacy policy</a>.</p>
+<p>The site is hosted on GitHub Pages. GitHub may log visits as described in its own privacy statement.</p>
+""", home="Home",
 )
 
 ES = dict(
@@ -118,12 +124,16 @@ ES = dict(
         ("El sonido se corta en mi móvil", "La app emula el procesador entero del FM-1, así que los firmwares más pesados pueden ser demasiado para un móvil modesto. La app muestra cuánta CPU se usa. En Settings, prueba un búfer de audio más largo o un reloj más lento, y deja Processor cores en Two. También ayuda un firmware más ligero."),
         ("¿Los knobs de mi FM-1 mueven los de la app?", f'Con el firmware <a href="{TETHER}">Tether</a> en el FM-1, sí. La mayoría de los demás envían por USB las notas de las teclas, pero no los knobs. Tether sustituye al firmware de tu FM-1, así que haz antes una copia de seguridad, como explica <a href="{TETHER_GUIDE}#instalarlo">su guía</a>.'),
         ("¿Pierdo mis patches al actualizar?", "No. Las versiones nuevas se instalan encima y los conservan. Si desinstalas la app se borran, así que antes expórtalos en <strong>Presets</strong> si quieres conservarlos. El archivo exportado solo lo puede leer esa misma versión del firmware."),
-        ("¿Recoge algún dato?", "No. No tiene cuentas, anuncios ni analíticas, y solo se conecta a internet para mostrar y descargar firmwares. El editor de un firmware es la página de su autor y se abre en tu navegador."),
+        ("¿Recoge algún dato?", "La app, no. No tiene cuentas, anuncios ni analíticas, y solo se conecta a internet para mostrar y descargar firmwares. El editor de un firmware es la página de su autor y se abre en tu navegador." + (" Esta web sí cuenta sus visitas, sin cookies: <a href=\"legal.html#website\">qué registra</a>." if GOAT else "")),
         ("¿Está en Google Play?", "Todavía no. Por ahora, descárgala solo desde esta página."),
         ("¿Cómo compruebo la descarga?", f"El SHA-256 de <code>{APK}</code> es <code>{R['sha256']}</code>. El de su certificado de firma es <code>{R['cert']}</code>."),
     ],
     note="FeMu-1 es un proyecto independiente. No está hecho, respaldado ni mantenido por M-VAVE ni por los autores de los firmwares.",
-    licence="Licencia", privacy="Privacidad", oss="Avisos de código abierto", thanks="Agradecimientos", legal_t="Licencia y privacidad", home="Inicio",
+    licence="Licencia", privacy="Privacidad", oss="Avisos de código abierto", thanks="Agradecimientos", legal_t="Licencia y privacidad",
+    site_privacy="""<h3 id="website">Esta web</h3>
+<p>Esta web (no la app) cuenta las visitas con <a href="https://www.goatcounter.com/">GoatCounter</a>, un servicio de estadísticas respetuoso con la privacidad. No usa cookies ni te sigue por otras webs. De cada visita registra la página, la web de la que vienes, tu navegador y sistema operativo, el tamaño de pantalla y el país aproximado (y la región en algunos países), y también cuenta los clics en los enlaces de descarga, Ko-fi y VirusTotal y en el botón de reproducir del vídeo. Tu dirección IP se usa para distinguir visitas únicas, pero no se guarda. Las estadísticas solo se ven en conjunto. Consulta la <a href="https://www.goatcounter.com/help/privacy">política de privacidad de GoatCounter</a>.</p>
+<p>La web está alojada en GitHub Pages. GitHub puede registrar las visitas según su propia declaración de privacidad.</p>
+""", home="Inicio",
 )
 
 
@@ -153,6 +163,7 @@ def page(t, name, title, body, up):
             "screenshot": [SITE + "images/" + i for i in ("panel.png", "firmwares.png", "sequencer.png", "upright.png")],
             "author": {"@type": "Person", "name": "serxiostudio", "url": "https://github.com/serxiostudio"},
         }, ensure_ascii=False) + "</script>\n"
+    count = f'<script data-goatcounter="https://{GOAT}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' if GOAT else ""
     return f"""<!DOCTYPE html>
 <!-- Generated by tools/build.py: edit that file, not this one. -->
 <html lang="{t['lang']}">
@@ -192,16 +203,22 @@ def page(t, name, title, body, up):
   <p>{t['note']}</p>
   <nav><a href="{studio}">Serxio Studio</a><a href="legal.html#licence">{t['licence']}</a><a href="legal.html#privacy">{t['privacy']}</a><a href="{up}OPEN-SOURCE-NOTICES.txt">{t['oss']}</a><a href="{up}THANKS.txt">{t['thanks']}</a><a href="{REPO}">GitHub</a></nav>
 </div></footer>
-</body>
+{count}</body>
 </html>
 """
 
 
+def click(name, title):
+    """Has a click on the link counted."""
+    return f' data-goatcounter-click="{name}" data-goatcounter-title="{title}"' if GOAT else ""
+
+
 def index(t, up):
+    apk, kofi, vt, play = click("download-apk", "Download APK"), click("ko-fi", "Ko-fi"), click("virustotal", "VirusTotal report"), click("play-video", "Play video")
     s = R["scan"]
     fill = lambda clean, some: clean if not s["flagged"] else some.format(f=s["flagged"], n=s["engines"])
-    scan = f'<a class="scan" href="{VT}">{SHIELD}{fill(t["clean"], t["scan"])}</a>' if s else ""
-    row = f'<div><dt>{t["scan_l"]}</dt><dd><a class="scan" href="{VT}">{fill(t["clean_s"], t["scan_s"])}</a></dd></div>' if s else ""
+    scan = f'<a class="scan" href="{VT}"{vt}>{SHIELD}{fill(t["clean"], t["scan"])}</a>' if s else ""
+    row = f'<div><dt>{t["scan_l"]}</dt><dd><a class="scan" href="{VT}"{vt}>{fill(t["clean_s"], t["scan_s"])}</a></dd></div>' if s else ""
     feats = "\n".join(f"    <div><h3>{a}</h3><p>{b}</p></div>" for a, b in t["features"])
     steps = "\n".join(f"      <li>{x}</li>" for x in t["steps"])
     faq = "\n".join(f"      <details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faq"])
@@ -211,8 +228,8 @@ def index(t, up):
     <h1>{t['h1']}</h1>
     <p class="lead">{t['lead']}</p>
     <div class="cta">
-      <a class="btn get" href="{APK_URL}">{DOWN}{t['download']}</a>
-      <a class="btn kofi" href="{KOFI}">{CUP}{t['coffee']}</a>
+      <a class="btn get" href="{APK_URL}"{apk}>{DOWN}{t['download']}</a>
+      <a class="btn kofi" href="{KOFI}"{kofi}>{CUP}{t['coffee']}</a>
     </div>
     <p class="fine">{t['fine']} {R['version']}.</p>
     {scan}
@@ -223,7 +240,7 @@ def index(t, up):
 <section class="band" id="video"><div class="wrap">
   <h2>{t['vh']}</h2>
   <p class="muted">{t['vp']}</p>
-  <a class="video-box" href="{up}video/femu-1-demo-{t['lang']}.mp4" aria-label="{t['vplay']}">
+  <a class="video-box" href="{up}video/femu-1-demo-{t['lang']}.mp4"{play} aria-label="{t['vplay']}">
     <img src="{up}images/video-{t['lang']}.jpg" width="1280" height="720" loading="lazy" alt="">
     <span class="video-play">{PLAY}</span>
   </a>
@@ -266,7 +283,7 @@ def index(t, up):
   <aside>
     <div class="box">
       <h2>{t['get']}</h2>
-      <a class="btn get" href="{APK_URL}">{DOWN}{t['download']}</a>
+      <a class="btn get" href="{APK_URL}"{apk}>{DOWN}{t['download']}</a>
       <dl class="spec">
         <div><dt>{t['version']}</dt><dd>{R['version']}</dd></div>
         <div><dt>Android</dt><dd>8.0+, 64 bit</dd></div>
@@ -279,7 +296,7 @@ def index(t, up):
     <div class="box">
       <h2>{t['support']}</h2>
       <p class="muted">{t['support_p']}</p>
-      <a class="btn kofi" href="{KOFI}">{CUP}Ko-fi</a>
+      <a class="btn kofi" href="{KOFI}"{kofi}>{CUP}Ko-fi</a>
       <p class="fine" style="margin:14px 0 0"><a href="{REPO}/issues">{t['issues']}</a></p>
     </div>
   </aside>
@@ -329,7 +346,7 @@ def legal(t, up, licence, privacy):
 </section>
 <section id="privacy"><h2>{t['privacy']}</h2>
 {text(ROOT / privacy)}
-</section>
+{t['site_privacy'] if GOAT else ""}</section>
 </main>""", up)
 
 
