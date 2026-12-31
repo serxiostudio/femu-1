@@ -35,7 +35,7 @@ EN = dict(
     lead="FeMu-1 emulates the M‑VAVE FM‑1 synthesizer. It runs the firmwares made for it, unmodified, and you switch from one to another in a few taps.",
     download="Download APK", coffee="Buy me a coffee",
     fine="Free, no ads. Android 8.0 or later, 64-bit phone. Version",
-    scan="{f} of {n} antivirus engines flag it on VirusTotal",
+    clean="Scanned on VirusTotal: no antivirus flags it", scan="Scanned on VirusTotal: {f} of {n} antivirus engines flag it",
     alt_panel="FeMu-1's panel: knobs, buttons, screen and keys, with the stock firmware running",
     fh="The whole synth, not just its sound",
     features=[
@@ -53,7 +53,7 @@ EN = dict(
            "Open it. Android asks you to allow your browser to install apps. Google Play Protect may also warn you, because the app does not come from Google Play.",
            "Open FeMu-1, tap <strong>Firmwares</strong>, then <strong>Download</strong>, and pick one.",
            "Play. The first time a firmware runs, the app spends some seconds preparing its code."],
-    get="Get it", version="Version", price="Price", free="Free", scan_l="VirusTotal", scan_s="{f} of {n} flag it", scan_d="Scanned on",
+    get="Get it", version="Version", price="Price", free="Free", scan_l="Virus scan", clean_s="Clean ↗", scan_s="{f} of {n} flag it ↗",
     releases="All versions and changes",
     support="Support FeMu-1", support_p="FeMu-1 is free. If you enjoy it, a coffee helps to keep it going.",
     issues="Report a bug or suggest a feature", fqh="Questions",
@@ -78,7 +78,7 @@ ES = dict(
     lead="FeMu-1 emula el sintetizador M‑VAVE FM‑1. Ejecuta sin modificarlos los firmwares hechos para él, y cambias de uno a otro con unos toques.",
     download="Descargar APK", coffee="Invítame a un café",
     fine="Gratis y sin anuncios. Android 8.0 o posterior, móvil de 64 bits. Versión",
-    scan="{f} de {n} antivirus la marcan en VirusTotal",
+    clean="Analizada en VirusTotal: ningún antivirus la marca", scan="Analizada en VirusTotal: {f} de {n} antivirus la marcan",
     alt_panel="Panel de FeMu-1: knobs, botones, pantalla y teclas, con el firmware original en marcha",
     fh="El sinte entero, no solo su sonido",
     features=[
@@ -96,7 +96,7 @@ ES = dict(
            "Ábrelo. Android te pedirá que permitas a tu navegador instalar apps. Google Play Protect también puede avisarte, porque la app no viene de Google Play.",
            "Abre FeMu-1, toca <strong>Firmwares</strong>, luego <strong>Download</strong>, y elige uno.",
            "Toca. La primera vez que se ejecuta un firmware, la app tarda unos segundos en preparar su código."],
-    get="Descargar", version="Versión", price="Precio", free="Gratis", scan_l="VirusTotal", scan_s="{f} de {n} la marcan", scan_d="Analizada el",
+    get="Descargar", version="Versión", price="Precio", free="Gratis", scan_l="Antivirus", clean_s="Limpia ↗", scan_s="{f} de {n} la marcan ↗",
     releases="Todas las versiones y cambios",
     support="Apoya FeMu-1", support_p="FeMu-1 es gratis. Si la disfrutas, un café ayuda a seguir.",
     issues="Informa de un fallo o sugiere una función", fqh="Preguntas",
@@ -177,9 +177,9 @@ def page(t, name, title, body, up):
 
 def index(t, up):
     s = R["scan"]
-    fill = lambda x: x.format(f=s["flagged"], n=s["engines"])
-    scan = f'<a class="scan" href="{VT}">{SHIELD}{fill(t["scan"])}</a>' if s else ""
-    row = f'<div><dt>{t["scan_l"]}</dt><dd><a href="{VT}">{fill(t["scan_s"])}</a></dd></div><div><dt>{t["scan_d"]}</dt><dd>{s["date"]}</dd></div>' if s else ""
+    fill = lambda clean, some: clean if not s["flagged"] else some.format(f=s["flagged"], n=s["engines"])
+    scan = f'<a class="scan" href="{VT}">{SHIELD}{fill(t["clean"], t["scan"])}</a>' if s else ""
+    row = f'<div><dt>{t["scan_l"]}</dt><dd><a class="scan" href="{VT}">{fill(t["clean_s"], t["scan_s"])}</a></dd></div>' if s else ""
     feats = "\n".join(f"    <div><h3>{a}</h3><p>{b}</p></div>" for a, b in t["features"])
     steps = "\n".join(f"      <li>{x}</li>" for x in t["steps"])
     faq = "\n".join(f"      <details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faq"])
