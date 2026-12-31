@@ -27,7 +27,7 @@ code { font: .9em ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywh
 .studio:hover { color: var(--amber); }
 .studio::after { content: "/"; color: var(--muted); margin-left: 12px; }
 .studio + .brand { margin-left: -10px; }
-@media (max-width: 760px) { .top .wrap { gap: 18px; } .studio { font-size: 14px; } .studio::after { margin-left: 8px; } }
+@media (max-width: 760px) { .studio + .brand { margin-left: -6px; } .studio { font-size: 14px; } .studio::after { margin-left: 8px; } }
 .brand img { width: 32px; height: 32px; }
 @media (max-width: 760px) { .brand { gap: 7px; } .brand img { width: 26px; height: 26px; } }
 .top nav { display: flex; gap: 22px; }
@@ -37,7 +37,9 @@ code { font: .9em ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywh
 .lang > * { padding: 10px 13px; text-decoration: none; color: var(--soft); }
 @media (max-width: 345px) { .top .wrap { gap: 10px; } .studio { font-size: 13px; } .lang > * { padding: 10px 9px; } }
 .lang [aria-current] { background: var(--amber); color: #1c1305; }
-@media (max-width: 760px) { .top nav { display: none; } }
+/* (a phone held sideways has the menu too, a little tighter) */
+@media (max-width: 760px) { .top .wrap { gap: 14px; } .top nav { gap: 12px; } .top nav a { font-size: 14px; white-space: nowrap; } .lang > * { padding: 10px 9px; } }
+@media (max-width: 639px) { .top nav { display: none; } }
 
 .hero { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 48px; align-items: center; padding: 60px 20px 64px; }
 h1 { font-size: clamp(36px, 5.4vw, 58px); margin: 0 0 18px; line-height: 1.04; }
