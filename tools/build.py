@@ -21,7 +21,8 @@ KOFI = "https://ko-fi.com/serxio"
 APK = f"FeMu-1-{R['version']}.apk"
 APK_URL = f"{REPO}/releases/download/v{R['version']}/{APK}"
 VT = "https://www.virustotal.com/gui/file/" + R["sha256"]
-TETHER = "https://github.com/utopick/fm1-pocket"
+TETHER = "https://thefirmwarehub.com/firmware/tether/"
+TETHER_GUIDE = "https://github.com/utopick/fm1-pocket/blob/HEAD/pocket/firmware/MANUAL.md"
 
 DOWN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>'
 CUP = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V6zm14 2h1.5a2.5 2.5 0 0 1 0 5H17v-2h1.5a.5.5 0 0 0 0-1H17V8zM4 20h12v1.5H4z"/></svg>'
@@ -60,7 +61,7 @@ EN = dict(
     faq=[
         ("Does it include any firmware?", "No. You download them in the app from the sites that publish them, or open a file of your own. Each one belongs to its author and has its own licence."),
         ("The sound breaks up on my phone", "The app emulates the FM-1's whole processor, so the heaviest firmwares can be too much for a modest phone. The app shows how much CPU is in use. In Settings, try a longer audio buffer or a slower clock, and leave Processor cores on Two. A lighter firmware also helps."),
-        ("Do my FM-1's knobs move the ones in the app?", f'With the <a href="{TETHER}">Tether</a> firmware on the FM-1, yes. Most other firmwares send the notes of the keys by USB, but not the knobs. Tether replaces the firmware on your FM-1, so make a backup first, as its guide explains.'),
+        ("Do my FM-1's knobs move the ones in the app?", f'With the <a href="{TETHER}">Tether</a> firmware on the FM-1, yes. Most other firmwares send the notes of the keys by USB, but not the knobs. Tether replaces the firmware on your FM-1, so make a backup first, as <a href="{TETHER_GUIDE}#installing-it">its guide</a> explains.'),
         ("Will I lose my patches when I update?", "No. New versions install over the old one and keep them. Uninstalling the app deletes them, so export them first under <strong>Presets</strong> if you want to keep them."),
         ("Does it collect any data?", "No. It has no accounts, ads or analytics, and it connects to the internet only to list and download firmwares. A firmware's editor is its author's page, and opens in your browser."),
         ("Is it on Google Play?", "Not yet. For now, download it only from this page."),
@@ -103,7 +104,7 @@ ES = dict(
     faq=[
         ("¿Incluye algún firmware?", "No. Los descargas en la app desde los sitios que los publican, o abres un archivo tuyo. Cada uno es de su autor y tiene su propia licencia."),
         ("El sonido se corta en mi móvil", "La app emula el procesador entero del FM-1, así que los firmwares más pesados pueden ser demasiado para un móvil modesto. La app muestra cuánta CPU se usa. En Settings, prueba un búfer de audio más largo o un reloj más lento, y deja Processor cores en Two. También ayuda un firmware más ligero."),
-        ("¿Los knobs de mi FM-1 mueven los de la app?", f'Con el firmware <a href="{TETHER}">Tether</a> en el FM-1, sí. La mayoría de los demás envían por USB las notas de las teclas, pero no los knobs. Tether sustituye al firmware de tu FM-1, así que haz antes una copia de seguridad, como explica su guía.'),
+        ("¿Los knobs de mi FM-1 mueven los de la app?", f'Con el firmware <a href="{TETHER}">Tether</a> en el FM-1, sí. La mayoría de los demás envían por USB las notas de las teclas, pero no los knobs. Tether sustituye al firmware de tu FM-1, así que haz antes una copia de seguridad, como explica <a href="{TETHER_GUIDE}#instalarlo">su guía</a>.'),
         ("¿Pierdo mis patches al actualizar?", "No. Las versiones nuevas se instalan encima y los conservan. Si desinstalas la app se borran, así que antes expórtalos en <strong>Presets</strong> si quieres conservarlos."),
         ("¿Recoge algún dato?", "No. No tiene cuentas, anuncios ni analíticas, y solo se conecta a internet para mostrar y descargar firmwares. El editor de un firmware es la página de su autor y se abre en tu navegador."),
         ("¿Está en Google Play?", "Todavía no. Por ahora, descárgala solo desde esta página."),

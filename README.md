@@ -15,7 +15,7 @@ unmodified, and you can switch from one to another in a few taps.
 - **MIDI in and out:** with USB devices and with other apps on the phone. MIDI learn assigns your controller to any control.
 - **Presets:** send `.syx` and `.mid` files to a firmware, open its author's web editor if it has one, and export all it has saved
   to one file, as a backup.
-- **A real FM-1 as the panel:** with the [Tether](https://github.com/utopick/fm1-pocket) firmware on it, its knobs, buttons
+- **A real FM-1 as the panel:** with the [Tether](https://thefirmwarehub.com/firmware/tether/) firmware on it, its knobs, buttons
   and keys work the app, and it shows the app's screen and lights. This is new, and tested so far only against an
   emulated unit.
 - **Sound:** it goes on behind other apps and with the screen off. The buffer adapts by itself, or you can set it.
