@@ -36,7 +36,7 @@ EN = dict(
     download="Download APK", coffee="Buy me a coffee",
     fine="Free, no ads. Android 8.0 or later, 64-bit phone. Version",
     clean="Scanned on VirusTotal: no antivirus flags it", scan="Scanned on VirusTotal: {f} of {n} antivirus engines flag it",
-    alt_panel="FeMu-1's panel: knobs, buttons, screen and keys, with the stock firmware running",
+    alt_panel="FeMu-1's panel: knobs, buttons, screen and keys, with the Felucca firmware running",
     fh="The whole synth, not just its sound",
     features=[
         ("Hundreds of firmwares", "Browse and search the community's firmwares and download them in the app, or open a <code>.fwsc</code> file of your own. Each one keeps its own patches and settings."),
@@ -46,8 +46,8 @@ EN = dict(
         ("Plays in the background", "The sound goes on behind other apps and with the screen off. The audio buffer adapts by itself, or you can set it. Two of the phone's cores share the heavy presets."),
         ("Your presets", "Send <code>.syx</code> and <code>.mid</code> files to the firmware, or open its author's web editor if it has one. Export all its sounds and settings to one file, as a backup."),
     ],
-    sh="One panel, many instruments", sp="Real captures of the app.",
-    c1="The list of firmwares to download", c2="InfeKt, one of the community's firmwares, on the panel", c3="The FM-1's screen at full size",
+    sh="One panel, many instruments", sp="The app with Felucca, one of the community's firmwares.",
+    c1="The list of firmwares to download", c2="Felucca's sequencer, playing", c3="The FM-1's screen at full size", c4="The panel, held upright",
     ih="Install it in a few minutes",
     steps=[f"On the phone, download <code>{APK}</code>.",
            "Open it. Android asks you to allow your browser to install apps. Google Play Protect may also warn you, because the app does not come from Google Play.",
@@ -79,7 +79,7 @@ ES = dict(
     download="Descargar APK", coffee="Invítame a un café",
     fine="Gratis y sin anuncios. Android 8.0 o posterior, móvil de 64 bits. Versión",
     clean="Analizada en VirusTotal: ningún antivirus la marca", scan="Analizada en VirusTotal: {f} de {n} antivirus la marcan",
-    alt_panel="Panel de FeMu-1: knobs, botones, pantalla y teclas, con el firmware original en marcha",
+    alt_panel="Panel de FeMu-1: knobs, botones, pantalla y teclas, con el firmware Felucca en marcha",
     fh="El sinte entero, no solo su sonido",
     features=[
         ("Cientos de firmwares", "Explora y busca los firmwares de la comunidad y descárgalos en la app, o abre un archivo <code>.fwsc</code> tuyo. Cada uno guarda sus propios patches y ajustes."),
@@ -89,8 +89,8 @@ ES = dict(
         ("Suena en segundo plano", "El sonido sigue detrás de otras apps y con la pantalla apagada. El búfer de audio se adapta solo, o lo ajustas tú. Dos núcleos del móvil se reparten los presets más pesados."),
         ("Tus presets", "Envía archivos <code>.syx</code> y <code>.mid</code> al firmware, o abre el editor web de su autor, si lo tiene. Exporta todos sus sonidos y ajustes a un archivo, como copia de seguridad."),
     ],
-    sh="Un panel, muchos instrumentos", sp="Capturas reales de la app, que está en inglés.",
-    c1="La lista de firmwares para descargar", c2="InfeKt, uno de los firmwares de la comunidad, en el panel", c3="La pantalla del FM-1 a tamaño completo",
+    sh="Un panel, muchos instrumentos", sp="La app con Felucca, uno de los firmwares de la comunidad. Los textos de la app están en inglés.",
+    c1="La lista de firmwares para descargar", c2="El secuenciador de Felucca, sonando", c3="La pantalla del FM-1 a tamaño completo", c4="El panel, con el móvil en vertical",
     ih="Instálala en unos minutos",
     steps=[f"En el móvil, descarga <code>{APK}</code>.",
            "Ábrelo. Android te pedirá que permitas a tu navegador instalar apps. Google Play Protect también puede avisarte, porque la app no viene de Google Play.",
@@ -132,7 +132,7 @@ def page(t, name, title, body, up):
             "description": t["desc"], "applicationCategory": "MultimediaApplication", "operatingSystem": "Android 8.0 or later",
             "softwareVersion": R["version"], "downloadUrl": APK_URL, "isAccessibleForFree": True,
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-            "screenshot": [SITE + "images/" + i for i in ("panel.png", "firmwares.png", "infekt.png")],
+            "screenshot": [SITE + "images/" + i for i in ("panel.png", "firmwares.png", "sequencer.png", "upright.png")],
             "author": {"@type": "Person", "name": "serxiostudio", "url": "https://github.com/serxiostudio"},
         }, ensure_ascii=False) + "</script>\n"
     return f"""<!DOCTYPE html>
@@ -195,7 +195,7 @@ def index(t, up):
     <p class="fine">{t['fine']} {R['version']}.</p>
     {scan}
   </div>
-  <div class="device"><img src="{up}images/panel.png" width="985" height="474" alt="{t['alt_panel']}"></div>
+  <div class="device"><img src="{up}images/panel.png" width="1400" height="674" alt="{t['alt_panel']}"></div>
 </div>
 
 <section class="band" id="features"><div class="wrap">
@@ -209,10 +209,11 @@ def index(t, up):
   <h2>{t['sh']}</h2>
   <p class="muted">{t['sp']}</p>
   <div class="screens">
-    <figure><img src="{up}images/firmwares.png" width="540" height="1102" loading="lazy" alt=""><figcaption>{t['c1']}</figcaption></figure>
+    <figure><img src="{up}images/firmwares.png" width="720" height="1424" loading="lazy" alt=""><figcaption>{t['c1']}</figcaption></figure>
+    <figure><img src="{up}images/upright.png" width="720" height="1473" loading="lazy" alt=""><figcaption>{t['c4']}</figcaption></figure>
     <div class="stack">
-      <figure><img src="{up}images/infekt.png" width="984" height="474" loading="lazy" alt=""><figcaption>{t['c2']}</figcaption></figure>
-      <figure><img src="{up}images/screen.png" width="1170" height="540" loading="lazy" alt=""><figcaption>{t['c3']}</figcaption></figure>
+      <figure><img src="{up}images/sequencer.png" width="1400" height="674" loading="lazy" alt=""><figcaption>{t['c2']}</figcaption></figure>
+      <figure><img src="{up}images/screen.png" width="1400" height="646" loading="lazy" alt=""><figcaption>{t['c3']}</figcaption></figure>
     </div>
   </div>
 </div></section>

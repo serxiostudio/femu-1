@@ -5,7 +5,7 @@ unmodified, and you can switch from one to another in a few taps.
 
 **[Download the latest version](https://github.com/serxiostudio/femu-1/releases/latest)** · [Website](https://serxiostudio.github.io/femu-1/) · [Buy me a coffee on Ko-fi](https://ko-fi.com/serxio)
 
-![The panel, with the stock firmware running](images/panel.png)
+![The panel, with the Felucca firmware running](images/panel.png)
 
 ## What it does
 
@@ -21,7 +21,9 @@ unmodified, and you can switch from one to another in a few taps.
 - **Sound:** it goes on behind other apps and with the screen off. The buffer adapts by itself, or you can set it.
   Two of the phone's cores share the heavy presets.
 
-<img src="images/firmwares.png" width="320" alt="The list of firmwares to download">
+<img src="images/firmwares.png" width="260" alt="The list of firmwares to download"> <img src="images/upright.png" width="260" alt="The panel held upright, with Felucca">
+
+![Felucca's sequencer, playing](images/sequencer.png)
 
 ## What you need
 
@@ -34,6 +36,8 @@ unmodified, and you can switch from one to another in a few taps.
 1. On the phone, open the [latest release](https://github.com/serxiostudio/femu-1/releases/latest) and download the `.apk` file.
 2. Open it. Android asks you to allow your browser to install apps.
 3. Google Play Protect may warn about it, because the app does not come from Google Play.
+
+The website links the APK's VirusTotal report and gives its SHA-256, to check the download.
 
 New versions install over the old one and keep your patches. Uninstalling the app deletes them, unless you export them
 first under **Presets**.
