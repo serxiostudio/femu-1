@@ -21,7 +21,6 @@ KOFI = "https://ko-fi.com/serxio"
 APK = f"FeMu-1-{R['version']}.apk"
 APK_URL = f"{REPO}/releases/download/v{R['version']}/{APK}"
 VT = "https://www.virustotal.com/gui/file/" + R["sha256"]
-VIDEO = "video/femu-1-demo-en.mp4"
 PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>'
 TETHER = "https://thefirmwarehub.com/firmware/tether/"
 TETHER_GUIDE = "https://github.com/utopick/fm1-pocket/blob/HEAD/pocket/firmware/MANUAL.md"
@@ -87,7 +86,7 @@ ES = dict(
     clean="Analizada en VirusTotal: ningún antivirus la marca", scan="Analizada en VirusTotal: {f} de {n} antivirus la marcan",
     alt_panel="Panel de FeMu-1: knobs, botones, pantalla y teclas, con el firmware Felucca en marcha",
     vh="Míralo en 45 segundos", vp="Toca Felucca y cambia a otros dos firmwares, Matrix 6000 y B3 ORGAN, con un toque.",
-    vn="Demo animada con el sonido y la pantalla del FM-1 generados por el motor de la app. La espera al arrancar cada firmware está cortada. Textos en inglés.",
+    vn="Demo animada con el sonido y la pantalla del FM-1 generados por el motor de la app. La espera al arrancar cada firmware está cortada.",
     vplay="Reproducir el vídeo de FeMu-1",
     fh="El sinte entero, no solo su sonido",
     features=[
@@ -138,8 +137,8 @@ def page(t, name, title, body, up):
     if name == "index.html":
         ld = '<script type="application/ld+json">' + json.dumps({
             "@context": "https://schema.org", "@type": "VideoObject", "name": "FeMu-1", "description": t["vp"],
-            "thumbnailUrl": SITE + "images/video.jpg", "contentUrl": SITE + VIDEO, "uploadDate": "2026-12-31T18:30:00+01:00",
-            "duration": "PT45S", "inLanguage": "en",
+            "thumbnailUrl": f"{SITE}images/video-{t['lang']}.jpg", "contentUrl": f"{SITE}video/femu-1-demo-{t['lang']}.mp4", "uploadDate": "2026-12-31T18:30:00+01:00",
+            "duration": "PT45S", "inLanguage": t["lang"],
         }, ensure_ascii=False) + '</script>\n<script type="application/ld+json">' + json.dumps({
             "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FeMu-1", "url": here(t["lang"]),
             "description": t["desc"], "applicationCategory": "MultimediaApplication", "operatingSystem": "Android 8.0 or later",
@@ -214,8 +213,8 @@ def index(t, up):
 <section class="band" id="video"><div class="wrap">
   <h2>{t['vh']}</h2>
   <p class="muted">{t['vp']}</p>
-  <a class="video-box" href="{up}{VIDEO}" aria-label="{t['vplay']}">
-    <img src="{up}images/video.jpg" width="1280" height="720" loading="lazy" alt="">
+  <a class="video-box" href="{up}video/femu-1-demo-{t['lang']}.mp4" aria-label="{t['vplay']}">
+    <img src="{up}images/video-{t['lang']}.jpg" width="1280" height="720" loading="lazy" alt="">
     <span class="video-play">{PLAY}</span>
   </a>
   <p class="fine">{t['vn']}</p>
