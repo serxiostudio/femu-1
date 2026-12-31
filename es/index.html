@@ -14,14 +14,17 @@
 <meta property="og:url" content="https://serxiostudio.github.io/femu-1/es/">
 <meta property="og:title" content="FeMu-1: el sintetizador FM-1, emulado en Android">
 <meta property="og:description" content="App gratuita para Android que emula el sintetizador M-VAVE FM-1. Ejecuta los firmwares del FM-1 sin modificarlos, con su panel, su sonido y su MIDI.">
-<meta property="og:image" content="https://serxiostudio.github.io/femu-1/images/og.png">
+<meta property="og:site_name" content="FeMu-1">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://serxiostudio.github.io/femu-1/images/og-es.png">
+<meta property="og:image:alt" content="Panel de FeMu-1: knobs, botones, pantalla y teclas, con el firmware Felucca en marcha">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#18191b">
 <link rel="icon" type="image/svg+xml" href="../images/icon.svg">
 <link rel="stylesheet" href="../style.css?v=7b25cfb5">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "FeMu-1", "description": "Toca Felucca y cambia a otros dos firmwares, Matrix 6000 y B3 ORGAN, con un toque.", "thumbnailUrl": "https://serxiostudio.github.io/femu-1/images/video-es.jpg", "contentUrl": "https://serxiostudio.github.io/femu-1/video/femu-1-demo-es.mp4", "uploadDate": "2026-12-31T18:30:00+01:00", "duration": "PT45S", "inLanguage": "es"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "FeMu-1", "description": "Toca Felucca y cambia a otros dos firmwares, Matrix 6000 y B3 ORGAN.", "thumbnailUrl": "https://serxiostudio.github.io/femu-1/images/video-es.jpg", "contentUrl": "https://serxiostudio.github.io/femu-1/video/femu-1-demo-es.mp4", "uploadDate": "2026-12-31T18:30:00+01:00", "duration": "PT45S", "inLanguage": "es"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FeMu-1", "url": "https://serxiostudio.github.io/femu-1/es/", "description": "App gratuita para Android que emula el sintetizador M-VAVE FM-1. Ejecuta los firmwares del FM-1 sin modificarlos, con su panel, su sonido y su MIDI.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Android 8.0 or later", "softwareVersion": "1.0.0", "downloadUrl": "https://github.com/serxiostudio/femu-1/releases/download/v1.0.0/FeMu-1-1.0.0.apk", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "screenshot": ["https://serxiostudio.github.io/femu-1/images/panel.png", "https://serxiostudio.github.io/femu-1/images/firmwares.png", "https://serxiostudio.github.io/femu-1/images/sequencer.png", "https://serxiostudio.github.io/femu-1/images/upright.png"], "author": {"@type": "Person", "name": "serxiostudio", "url": "https://github.com/serxiostudio"}}</script>
 </head>
 <body>
@@ -47,7 +50,7 @@
 
 <section class="band" id="video"><div class="wrap">
   <h2>Míralo en 45 segundos</h2>
-  <p class="muted">Toca Felucca y cambia a otros dos firmwares, Matrix 6000 y B3 ORGAN, con un toque.</p>
+  <p class="muted">Toca Felucca y cambia a otros dos firmwares, Matrix 6000 y B3 ORGAN.</p>
   <a class="video-box" href="../video/femu-1-demo-es.mp4" aria-label="Reproducir el vídeo de FeMu-1">
     <img src="../images/video-es.jpg" width="1280" height="720" loading="lazy" alt="">
     <span class="video-play"><svg width="38" height="38" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></span>
@@ -87,7 +90,7 @@
       <ol class="steps">
       <li>En el móvil, descarga <code>FeMu-1-1.0.0.apk</code>.</li>
       <li>Ábrelo. Android te pedirá que permitas a tu navegador instalar apps. Google Play Protect también puede avisarte, porque la app no viene de Google Play.</li>
-      <li>Abre FeMu-1, toca <strong>Firmwares</strong>, luego <strong>Download</strong>, y elige uno.</li>
+      <li>Abre FeMu-1 y elige un firmware. La primera vez, la lista se abre sola; después, toca <strong>Firmwares</strong> y luego <strong>Download</strong>.</li>
       <li>Toca. La primera vez que se ejecuta un firmware, la app tarda unos segundos en preparar su código.</li>
       </ol>
     </section>
@@ -96,7 +99,7 @@
       <details><summary>¿Incluye algún firmware?</summary><p>No. Los descargas en la app desde los sitios que los publican, o abres un archivo tuyo. Cada uno es de su autor y tiene su propia licencia.</p></details>
       <details><summary>El sonido se corta en mi móvil</summary><p>La app emula el procesador entero del FM-1, así que los firmwares más pesados pueden ser demasiado para un móvil modesto. La app muestra cuánta CPU se usa. En Settings, prueba un búfer de audio más largo o un reloj más lento, y deja Processor cores en Two. También ayuda un firmware más ligero.</p></details>
       <details><summary>¿Los knobs de mi FM-1 mueven los de la app?</summary><p>Con el firmware <a href="https://thefirmwarehub.com/firmware/tether/">Tether</a> en el FM-1, sí. La mayoría de los demás envían por USB las notas de las teclas, pero no los knobs. Tether sustituye al firmware de tu FM-1, así que haz antes una copia de seguridad, como explica <a href="https://github.com/utopick/fm1-pocket/blob/HEAD/pocket/firmware/MANUAL.md#instalarlo">su guía</a>.</p></details>
-      <details><summary>¿Pierdo mis patches al actualizar?</summary><p>No. Las versiones nuevas se instalan encima y los conservan. Si desinstalas la app se borran, así que antes expórtalos en <strong>Presets</strong> si quieres conservarlos.</p></details>
+      <details><summary>¿Pierdo mis patches al actualizar?</summary><p>No. Las versiones nuevas se instalan encima y los conservan. Si desinstalas la app se borran, así que antes expórtalos en <strong>Presets</strong> si quieres conservarlos. El archivo exportado solo lo puede leer esa misma versión del firmware.</p></details>
       <details><summary>¿Recoge algún dato?</summary><p>No. No tiene cuentas, anuncios ni analíticas, y solo se conecta a internet para mostrar y descargar firmwares. El editor de un firmware es la página de su autor y se abre en tu navegador.</p></details>
       <details><summary>¿Está en Google Play?</summary><p>Todavía no. Por ahora, descárgala solo desde esta página.</p></details>
       <details><summary>¿Cómo compruebo la descarga?</summary><p>El SHA-256 de <code>FeMu-1-1.0.0.apk</code> es <code>c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3</code>. El de su certificado de firma es <code>2024a4746c8a4debfdf26d1e28f1e808fad0a7dadd38983679e864405635d7eb</code>.</p></details>
@@ -113,7 +116,7 @@
         <div><dt>Antivirus</dt><dd><a class="scan" href="https://www.virustotal.com/gui/file/c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3">Limpia ↗</a></dd></div>
         <div class="hash"><dt>SHA-256</dt><dd><code>c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3</code></dd></div>
       </dl>
-      <p class="fine" style="margin:14px 0 0"><a href="https://github.com/serxiostudio/femu-1/releases">Todas las versiones y cambios</a></p>
+      <p class="fine" style="margin:14px 0 0"><a href="https://github.com/serxiostudio/femu-1/releases">Todas las versiones</a></p>
     </div>
     <div class="box">
       <h2>Apoya FeMu-1</h2>

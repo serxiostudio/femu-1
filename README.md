@@ -39,11 +39,11 @@ unmodified, and you can switch from one to another in a few taps.
 
 The website links the APK's VirusTotal report and gives its SHA-256, to check the download.
 
-New versions install over the old one and keep your patches. Uninstalling the app deletes them, unless you export them
-first under **Presets**.
+New versions install over the old one and keep your patches. Uninstalling the app deletes them, so export them first
+under **Presets** if you want to keep them. Only the same version of the firmware can read the exported file back.
 
-No firmware is included. Open **Firmwares** in the app, then **Download**, and pick one. The first time a firmware runs, the
-app spends some seconds preparing its code.
+No firmware is included. The first time, the app opens the list to pick one; later, tap **Firmwares**, then **Download**.
+The first time a firmware runs, the app spends some seconds preparing its code.
 
 ## Licence and privacy
 
