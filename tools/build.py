@@ -197,7 +197,6 @@ def index(t, up):
   </div>
   <div class="device"><img src="{up}images/panel.png" width="985" height="474" alt="{t['alt_panel']}"></div>
 </div>
-<div class="keys" aria-hidden="true"></div>
 
 <section class="band" id="features"><div class="wrap">
   <h2>{t['fh']}</h2>
