@@ -40,11 +40,11 @@
     <h1>An FM‑1 inside your Android phone</h1>
     <p class="lead">FeMu-1 emulates the M‑VAVE FM‑1 synthesizer. It runs the firmwares made for it, unmodified, and you switch from one to another in a few taps.</p>
     <div class="cta">
-      <a class="btn get" href="https://github.com/serxiostudio/femu-1/releases/download/v1.0.0/FeMu-1-1.0.0.apk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>Download APK</a>
-      <a class="btn kofi" href="https://ko-fi.com/serxio"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V6zm14 2h1.5a2.5 2.5 0 0 1 0 5H17v-2h1.5a.5.5 0 0 0 0-1H17V8zM4 20h12v1.5H4z"/></svg>Buy me a coffee</a>
+      <a class="btn get" href="https://github.com/serxiostudio/femu-1/releases/download/v1.0.0/FeMu-1-1.0.0.apk" data-goatcounter-click="download-apk" data-goatcounter-title="Download APK"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>Download APK</a>
+      <a class="btn kofi" href="https://ko-fi.com/serxio" data-goatcounter-click="ko-fi" data-goatcounter-title="Ko-fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V6zm14 2h1.5a2.5 2.5 0 0 1 0 5H17v-2h1.5a.5.5 0 0 0 0-1H17V8zM4 20h12v1.5H4z"/></svg>Buy me a coffee</a>
     </div>
     <p class="fine">Free, no ads. Android 8.0 or later, 64-bit phone. Version 1.0.0.</p>
-    <a class="scan" href="https://www.virustotal.com/gui/file/c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Scanned on VirusTotal: no antivirus flags it</a>
+    <a class="scan" href="https://www.virustotal.com/gui/file/c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3" data-goatcounter-click="virustotal" data-goatcounter-title="VirusTotal report"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Scanned on VirusTotal: no antivirus flags it</a>
   </div>
   <div class="device"><img src="images/panel.png" width="1400" height="674" alt="FeMu-1's panel: knobs, buttons, screen and keys, with the Felucca firmware running"></div>
 </div>
@@ -52,7 +52,7 @@
 <section class="band" id="video"><div class="wrap">
   <h2>See it in 45 seconds</h2>
   <p class="muted">Play Felucca, then switch to two other firmwares, Matrix 6000 and B3 ORGAN.</p>
-  <a class="video-box" href="video/femu-1-demo-en.mp4" aria-label="Play the FeMu-1 video">
+  <a class="video-box" href="video/femu-1-demo-en.mp4" data-goatcounter-click="play-video" data-goatcounter-title="Play video" aria-label="Play the FeMu-1 video">
     <img src="images/video-en.jpg" width="1280" height="720" loading="lazy" alt="">
     <span class="video-play"><svg width="38" height="38" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></span>
   </a>
@@ -102,7 +102,7 @@
       <details><summary>The sound breaks up on my phone</summary><p>The app emulates the FM-1's whole processor, so the heaviest firmwares can be too much for a modest phone. The app shows how much CPU is in use. In Settings, try a longer audio buffer or a slower clock, and leave Processor cores on Two. A lighter firmware also helps.</p></details>
       <details><summary>Do my FM-1's knobs move the ones in the app?</summary><p>With the <a href="https://thefirmwarehub.com/firmware/tether/">Tether</a> firmware on the FM-1, yes. Most other firmwares send the notes of the keys by USB, but not the knobs. Tether replaces the firmware on your FM-1, so make a backup first, as <a href="https://github.com/utopick/fm1-pocket/blob/HEAD/pocket/firmware/MANUAL.md#installing-it">its guide</a> explains.</p></details>
       <details><summary>Will I lose my patches when I update?</summary><p>No. New versions install over the old one and keep them. Uninstalling the app deletes them, so export them first under <strong>Presets</strong> if you want to keep them. Only the same version of the firmware can read the exported file back.</p></details>
-      <details><summary>Does it collect any data?</summary><p>The app does not. It has no accounts, ads or analytics, and it connects to the internet only to list and download firmwares. A firmware's editor is its author's page, and opens in your browser.</p></details>
+      <details><summary>Does it collect any data?</summary><p>The app does not. It has no accounts, ads or analytics, and it connects to the internet only to list and download firmwares. A firmware's editor is its author's page, and opens in your browser. This website does count its visits, without cookies: <a href="legal.html#website">what it records</a>.</p></details>
       <details><summary>Is it on Google Play?</summary><p>Not yet. For now, download it only from this page.</p></details>
       <details><summary>How can I check the download?</summary><p>The SHA-256 of <code>FeMu-1-1.0.0.apk</code> is <code>c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3</code>. The one of its signing certificate is <code>2024a4746c8a4debfdf26d1e28f1e808fad0a7dadd38983679e864405635d7eb</code>.</p></details>
     </section>
@@ -110,12 +110,12 @@
   <aside>
     <div class="box">
       <h2>Get it</h2>
-      <a class="btn get" href="https://github.com/serxiostudio/femu-1/releases/download/v1.0.0/FeMu-1-1.0.0.apk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>Download APK</a>
+      <a class="btn get" href="https://github.com/serxiostudio/femu-1/releases/download/v1.0.0/FeMu-1-1.0.0.apk" data-goatcounter-click="download-apk" data-goatcounter-title="Download APK"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>Download APK</a>
       <dl class="spec">
         <div><dt>Version</dt><dd>1.0.0</dd></div>
         <div><dt>Android</dt><dd>8.0+, 64 bit</dd></div>
         <div><dt>Price</dt><dd>Free</dd></div>
-        <div><dt>Virus scan</dt><dd><a class="scan" href="https://www.virustotal.com/gui/file/c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3">Clean ↗</a></dd></div>
+        <div><dt>Virus scan</dt><dd><a class="scan" href="https://www.virustotal.com/gui/file/c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3" data-goatcounter-click="virustotal" data-goatcounter-title="VirusTotal report">Clean ↗</a></dd></div>
         <div class="hash"><dt>SHA-256</dt><dd><code>c68fcfdb968ae0d50bdc2aaa3335fd51d5bf47252c624ea6c4f3c122b96a94f3</code></dd></div>
       </dl>
       <p class="fine" style="margin:14px 0 0"><a href="https://github.com/serxiostudio/femu-1/releases">All versions</a></p>
@@ -123,7 +123,7 @@
     <div class="box">
       <h2>Support FeMu-1</h2>
       <p class="muted">FeMu-1 is free. If you enjoy it, a coffee helps to keep it going.</p>
-      <a class="btn kofi" href="https://ko-fi.com/serxio"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V6zm14 2h1.5a2.5 2.5 0 0 1 0 5H17v-2h1.5a.5.5 0 0 0 0-1H17V8zM4 20h12v1.5H4z"/></svg>Ko-fi</a>
+      <a class="btn kofi" href="https://ko-fi.com/serxio" data-goatcounter-click="ko-fi" data-goatcounter-title="Ko-fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V6zm14 2h1.5a2.5 2.5 0 0 1 0 5H17v-2h1.5a.5.5 0 0 0 0-1H17V8zM4 20h12v1.5H4z"/></svg>Ko-fi</a>
       <p class="fine" style="margin:14px 0 0"><a href="https://github.com/serxiostudio/femu-1/issues">Report a bug or suggest a feature</a></p>
     </div>
   </aside>
@@ -148,5 +148,6 @@ document.querySelector('.video-box').addEventListener('click', function (e) {
   <p>FeMu-1 is an independent project. It is not made, endorsed or supported by M-VAVE or by the authors of the firmwares.</p>
   <nav><a href="https://serxiostudio.github.io/">Serxio Studio</a><a href="legal.html#licence">Licence</a><a href="legal.html#privacy">Privacy</a><a href="OPEN-SOURCE-NOTICES.txt">Open source notices</a><a href="THANKS.txt">Thanks</a><a href="https://github.com/serxiostudio/femu-1">GitHub</a></nav>
 </div></footer>
+<script data-goatcounter="https://femu1.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
