@@ -67,6 +67,7 @@ EN = dict(
     issues="Report a bug or suggest a feature", fqh="Questions",
     faq=[
         ("Does it include any firmware?", "No. You download them in the app from the sites that publish them, or open a file of your own. Each one belongs to its author and has its own licence."),
+        ("Do all the firmwares work?", "Not necessarily. Most of the list has been tried in the emulator that the app uses. The rest, mostly newer ones, say \"Not tried in the emulator\" in their description, and some may not work: there were about 160 at the end of 2026."),
         ("The sound breaks up on my phone", "The app emulates the FM-1's whole processor, so the heaviest firmwares can be too much for a modest phone. The app shows how much CPU is in use. In Settings, try a longer audio buffer or a slower clock, and leave Processor cores on Two. A lighter firmware also helps."),
         ("Do my FM-1's knobs move the ones in the app?", f'With the <a href="{TETHER}">Tether</a> firmware on the FM-1, yes. Most other firmwares send the notes of the keys by USB, but not the knobs. Tether replaces the firmware on your FM-1, so make a backup first, as <a href="{TETHER_GUIDE}#installing-it">its guide</a> explains.'),
         ("Will I lose my patches when I update?", "No. New versions install over the old one and keep them. Uninstalling the app deletes them, so export them first under <strong>Presets</strong> if you want to keep them. Only the same version of the firmware can read the exported file back."),
@@ -113,6 +114,7 @@ ES = dict(
     issues="Informa de un fallo o sugiere una función", fqh="Preguntas",
     faq=[
         ("¿Incluye algún firmware?", "No. Los descargas en la app desde los sitios que los publican, o abres un archivo tuyo. Cada uno es de su autor y tiene su propia licencia."),
+        ("¿Funcionan todos los firmwares?", "No necesariamente. La mayoría de los de la lista se han probado en el emulador que usa la app. El resto, casi todos más nuevos, llevan en su descripción el aviso «Not tried in the emulator» (no probado en el emulador), y puede que alguno no funcione: eran unos 160 a finales de 2026."),
         ("El sonido se corta en mi móvil", "La app emula el procesador entero del FM-1, así que los firmwares más pesados pueden ser demasiado para un móvil modesto. La app muestra cuánta CPU se usa. En Settings, prueba un búfer de audio más largo o un reloj más lento, y deja Processor cores en Two. También ayuda un firmware más ligero."),
         ("¿Los knobs de mi FM-1 mueven los de la app?", f'Con el firmware <a href="{TETHER}">Tether</a> en el FM-1, sí. La mayoría de los demás envían por USB las notas de las teclas, pero no los knobs. Tether sustituye al firmware de tu FM-1, así que haz antes una copia de seguridad, como explica <a href="{TETHER_GUIDE}#instalarlo">su guía</a>.'),
         ("¿Pierdo mis patches al actualizar?", "No. Las versiones nuevas se instalan encima y los conservan. Si desinstalas la app se borran, así que antes expórtalos en <strong>Presets</strong> si quieres conservarlos. El archivo exportado solo lo puede leer esa misma versión del firmware."),
